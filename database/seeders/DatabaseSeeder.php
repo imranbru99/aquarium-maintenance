@@ -248,5 +248,7 @@ Staff: route-facing visit records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
